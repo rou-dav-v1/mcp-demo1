@@ -1,0 +1,4 @@
+com\ai\mcp_demo\entity\CartItem.class
+com\ai\mcp_demo\repository\CartItemRepository.class
+com\ai\mcp_demo\tools\ShoppingCartMcpService.class
+com\ai\mcp_demo\McpDemoApplication.class
